@@ -5,7 +5,7 @@ export default defineConfig({
   lang: 'es-ES',
   title: 'Auditoría de Seguridad Web',
   description: 'Guía técnica: OWASP Top 10, SQLi, XSS y análisis con Nmap',
-  base: '/auditoria-web-vitepress/',
+  base: '/auditoria-seguridad-web/',
   head: [['link', { rel: 'icon', href: '/auditoria-web-vitepress/capturas/owasp-top10.svg' }]],
   themeConfig: {
     nav: [
