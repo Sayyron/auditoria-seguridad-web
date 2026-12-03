@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" font-family="monospace" font-size="14">
+<rect width="640" height="300" rx="10" fill="#1e1e2e"/>
+<rect width="640" height="28" rx="10" fill="#313244"/>
+<circle cx="18" cy="14" r="6" fill="#f38ba8"/><circle cx="38" cy="14" r="6" fill="#f9e2af"/><circle cx="58" cy="14" r="6" fill="#a6e3a1"/>
+<g fill="#cdd6f4">
+<text x="16" y="56" fill="#a6e3a1">$ nmap -sV 192.168.56.101</text>
+<text x="16" y="84">Starting Nmap 7.94 ( https://nmap.org )</text>
+<text x="16" y="108">Nmap scan report for 192.168.56.101</text>
+<text x="16" y="132">Host is up (0.00042s latency).</text>
+<text x="16" y="164" fill="#89b4fa">PORT     STATE SERVICE VERSION</text>
+<text x="16" y="188">22/tcp   open  ssh     OpenSSH 8.9p1</text>
+<text x="16" y="212">80/tcp   open  http    Apache httpd 2.4.52</text>
+<text x="16" y="236">3306/tcp open  mysql   MySQL 8.0.35</text>
+<text x="16" y="268" fill="#f9e2af">Captura ilustrativa: sustituir por una real</text>
+</g></svg>

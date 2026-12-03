@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" font-family="sans-serif">
+<rect width="400" height="400" rx="12" fill="#0f172a"/>
+<text x="200" y="50" text-anchor="middle" font-size="26" font-weight="bold" fill="#f8fafc">OWASP Top 10</text>
+<text x="200" y="76" text-anchor="middle" font-size="14" fill="#94a3b8">Riesgos críticos en aplicaciones web</text>
+<g font-size="15" fill="#f8fafc">
+<rect x="40" y="100" width="320" height="36" rx="6" fill="#dc2626"/><text x="56" y="124">A01 · Broken Access Control</text>
+<rect x="40" y="144" width="320" height="36" rx="6" fill="#ea580c"/><text x="56" y="168">A02 · Cryptographic Failures</text>
+<rect x="40" y="188" width="320" height="36" rx="6" fill="#d97706"/><text x="56" y="212">A03 · Injection (SQLi, XSS)</text>
+<rect x="40" y="232" width="320" height="36" rx="6" fill="#65a30d"/><text x="56" y="256">A04 · Insecure Design</text>
+<rect x="40" y="276" width="320" height="36" rx="6" fill="#0891b2"/><text x="56" y="300">A05 · Security Misconfiguration</text>
+<text x="200" y="352" text-anchor="middle" fill="#94a3b8" font-size="13">… A06 a A10</text>
+</g></svg>
